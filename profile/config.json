@@ -1,0 +1,79 @@
+{
+  "username": "Iamishfaq07",
+  "headerName": "ISHFAQ",
+  "fullName": "Ishfaq Ahmad Bhat",
+  "role": "AppSec & Offensive Security Lead · AI Red Teaming & LLM Security",
+  "location": "Srinagar, India · Remote",
+  "about": [
+    { "type": "feat", "message": "building Orbit AI: AI job search on web, Windows and macOS", "date": "now" },
+    { "type": "feat", "message": "ship KashSec Academy: 26 paths, 507 lessons, 50 browser labs", "date": "2026" },
+    { "type": "feat", "message": "AI red teaming: prompt injection, jailbreaks, LLM evaluation", "date": "2025" },
+    { "type": "perf", "message": "AppSec at R1RCM: 100% AST coverage on 2.2k repos, vulns -35% YoY", "date": "2024" },
+    { "type": "feat", "message": "security programs at Synology, Employee of the Year 2023", "date": "2021" },
+    { "type": "init", "message": "first security engineer job at BQE Software", "date": "2017" }
+  ],
+  "stack": [
+    { "name": "Burp Suite", "icon": "siBurpsuite" },
+    { "name": "Metasploit", "icon": "siMetasploit" },
+    { "name": "Kali Linux", "icon": "siKalilinux" },
+    { "name": "Nmap", "icon": "radar" },
+    { "name": "Wireshark", "icon": "siWireshark" },
+    { "name": "OWASP", "icon": "siOwasp" },
+    { "name": "Nuclei", "icon": "atom" },
+    { "name": "SonarQube", "icon": "siSonarqubeserver" },
+    { "name": "Actions", "icon": "siGithubactions" },
+    { "name": "Jenkins", "icon": "siJenkins" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Splunk", "icon": "siSplunk" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Bash", "icon": "siGnubash" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "Swift", "icon": "siSwift" }
+  ],
+  "certifications": [
+    { "name": "LPT Master", "issuer": "EC-Council" },
+    { "name": "CPENT", "issuer": "EC-Council" },
+    { "name": "CEH Master", "issuer": "EC-Council" },
+    { "name": "eJPT", "issuer": "INE" },
+    { "name": "Cybersecurity", "issuer": "Google" },
+    { "name": "AIP Builder", "issuer": "Palantir" },
+    { "name": "NSE 2", "issuer": "Fortinet" },
+    { "name": "CNSS", "issuer": "ICSI" }
+  ],
+  "projects": [
+    {
+      "name": "Orbit AI",
+      "link": "https://orbitanswer.com",
+      "description": "All-in-one AI job search: resume scoring, mock interviews and a live interview copilot.",
+      "language": "TypeScript",
+      "tags": ["web", "desktop", "ai"]
+    },
+    {
+      "name": "KashSec",
+      "link": "https://github.com/Iamishfaq07/KashSec",
+      "description": "Free cybersecurity academy at kashsec.com: 26 paths, 507 lessons, 50 browser labs.",
+      "language": "HTML",
+      "tags": ["security", "education"]
+    },
+    {
+      "name": "Nuclei-Template-MCP",
+      "link": "https://github.com/Iamishfaq07/Nuclei-Template-MCP",
+      "description": "Turns captured HTTP requests into verified Nuclei templates across 11 vulnerability classes.",
+      "language": "Python",
+      "tags": ["mcp", "nuclei", "llm"]
+    },
+    {
+      "name": "OSCP-AutoPwn-Framework",
+      "link": "https://github.com/Iamishfaq07/OSCP-AutoPwn-Framework",
+      "description": "Recon to exploitation for OSCP labs: phased enumeration, Nuclei, Metasploit, resumable sessions.",
+      "language": "Python",
+      "tags": ["offsec", "lab-only"]
+    }
+  ],
+  "links": [
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/iamishfaq07/", "icon": "linkedin" },
+    { "name": "GitHub", "url": "https://github.com/Iamishfaq07", "icon": "siGithub" },
+    { "name": "X", "url": "https://x.com/iamishfaq07", "icon": "siX" },
+    { "name": "KashSec", "url": "https://kashsec.com", "icon": "globe" }
+  ]
+}
